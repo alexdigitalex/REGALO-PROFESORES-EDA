@@ -1,7 +1,7 @@
 # REGALO-PROFESORES-EDA
 # 📊 Auditoría Estadística y EDA: El Regalo de Navidad (n = 21)
 
-Este repositorio contiene un **Análisis Exploratorio de Datos (EDA)** realizado con Python para contextualizar, con rigor estadístico y un toque de humor, el esfuerzo financiero real detrás del regalo de fin de curso entregado a nuestros profesores.
+Este repositorio contiene un **Análisis Exploratorio de Datos (EDA)** realizado con Python para contextualizar, con rigor estadístico y un toque de humor, el esfuerzo financiero real detrás del regalo de Navidad entregado a nuestros profesores.
 
 ### 1. Resumen Visual del Esfuerzo y Equivalencia
 ![KPI de Generosidad y Equivalencia](eda_regalo_profes.png)
